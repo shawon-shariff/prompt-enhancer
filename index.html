@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Prompt Enhancer</title>
+    <link rel="stylesheet" href="./assets/style.css">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1><i class="fa-solid fa-wand-magic-sparkles"></i> The Prompt Enhancer</h1>
+        <p class="subtitle">Supercharge your prompts with clarity and structure</p>
+        <button id="themeToggle" class="theme-toggle"><i class="fa-solid fa-moon"></i> Dark Mode</button>
+    </header>
+
+    <main>
+        <!-- Form Section -->
+        <form id="promptForm" class="card">
+            <label for="promptText"><i class="fa-solid fa-pen-to-square"></i> Write your prompt:</label>
+            <textarea id="promptText" name="promptText" rows="8"
+                placeholder="Type your brilliant idea here..."></textarea>
+
+            <fieldset class="checkbox-group">
+                <legend><i class="fa-solid fa-list-check"></i> Select Section Types:</legend>
+                <label>
+                    <input type="checkbox" name="sectionType" value="system" checked>
+                    System instructions
+                </label>
+                <label>
+                    <input type="checkbox" name="sectionType" value="examples" checked>
+                    Examples for Prompt
+                </label>
+            </fieldset>
+
+            <button type="submit" id="enhanceBtn" class="primary-btn">
+                <i class="fa-solid fa-bolt"></i> Enhance Prompt
+            </button>
+        </form>
+
+        <!-- Toast Container -->
+        <div id="toastContainer" class="toast-container"></div>
+
+        <!-- Results Section -->
+        <section id="resultSection" class="card hidden">
+            <h2><i class="fa-solid fa-star"></i> Enhanced Result</h2>
+            <div class="loadingspinner hidden" id="loadingSpinner">
+                <div id="square1"></div>
+                <div id="square2"></div>
+                <div id="square3"></div>
+                <div id="square4"></div>
+                <div id="square5"></div>
+            </div>
+            <div class="result-header">
+                <button id="copyBtn" class="copy-btn hidden"><i class="fa-regular fa-copy"></i> Copy</button>
+            </div>
+            <div id="resultOutput" class="result"></div>
+        </section>
+    </main>
+
+    <!-- Features Section -->
+    <section class="card features">
+        <h2><i class="fa-solid fa-gem"></i> Why Choose The Prompt Enhancer?</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <h3><i class="fa-solid fa-bullseye"></i> Precision</h3>
+                <p>Structure your thoughts clearly with well-defined sections.</p>
+            </div>
+            <div class="feature">
+                <h3><i class="fa-solid fa-bolt"></i> Speed</h3>
+                <p>Generate polished prompts faster than you can say “AI”.</p>
+            </div>
+            <div class="feature">
+                <h3><i class="fa-solid fa-lightbulb"></i> Creativity</h3>
+                <p>Use examples and system guidance to unlock fresh ideas.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>🚀 Tappware Solutions Ltd. - 2026 - All rights reserved.</p>
+    </footer>
+
+    <script src="./assets/script.js"></script>
+</body>
+
+</html>
